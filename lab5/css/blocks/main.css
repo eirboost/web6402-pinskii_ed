@@ -1,0 +1,7 @@
+.main {
+  flex: 1;
+  position: relative;
+  min-height: 100vh;
+  background: #1A1A1D;
+  overflow: hidden;
+}
