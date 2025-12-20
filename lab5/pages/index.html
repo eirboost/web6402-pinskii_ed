@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../css/main_index.css">
   <script src="../scripts/login.js" defer></script>
+  <script src="../scripts/modal.js" defer></script>
   <title>Главная страница</title>
 </head>
 <body>
@@ -27,9 +28,9 @@
             </li>
           </ul>
         </nav>
-        <a class="header__cart-link" href="#" aria-label="Корзина">
-          <img class="header__cart" src="https://placehold.co/32x32" height="32" width="32" alt="Корзина">
-        </a>
+        <button class="header__profile-button" type="button" aria-label="Профиль">
+          <img class="header__profile" src="https://placehold.co/32x32" height="32" width="32" alt="Профиль">
+        </button>
       </div>
     </div>
   </header>
@@ -42,10 +43,13 @@
     </div>
 
     <div class="container">
-      <div class= "login__wrapper login--active"> <!-- login--active -->
+      <div class= "login__wrapper"> <!-- login--active -->
         <div class="login__overlay">
           <div class="login">
             <h1 class="login__title">Авторизация</h1>
+            <button class="login__close-btn" type="button" aria-label="Закрыть окно авторизации">
+              <img class="login__cross" src="https://placehold.co/32x32" height="32" width="32" alt="Крест">
+            </button>
             <form class="login__form" action="#" method="post">
               <div class="login__field">
                 <label class="login__label" for="login">Логин</label>
