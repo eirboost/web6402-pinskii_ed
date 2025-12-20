@@ -84,6 +84,8 @@ form.addEventListener('submit', async (event) => {
     const result = await response.json();
     console.log('Ответ сервера:', result);
     alert('Данные успешно отправлены');
+    
+    form.reset();
   } catch (error) {
     console.error('Ошибка POST-запроса:', error.message);
     alert('Ошибка при отправке формы');
@@ -106,10 +108,6 @@ async function loadUsers() {
     console.error('Ошибка получения данных:', error.message);
   }
 }
-
-/* ===================== */
-/* ПЕРИОДИЧЕСКИЙ ЗАПРОС   */
-/* ===================== */
 
 // первый вызов сразу
 loadUsers();
