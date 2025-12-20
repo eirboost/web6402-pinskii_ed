@@ -1,0 +1,101 @@
+.login__wrapper {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.login--active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+
+.login__overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.login {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  padding: 40px;
+  background-color: #1A1A1D;
+  border-radius: 8px;
+  z-index: 1;
+}
+
+.login__title {
+  margin: 0 0 30px;
+  text-align: center;
+  font-size: 28px;
+}
+
+.login__close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.login__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login__field {
+  display: flex;
+  flex-direction: column;
+}
+
+.login__label {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.login__label--s {
+  font-size: 12px;
+}
+
+.login__input {
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login__input:focus {
+  outline: none;
+  border-color: #c3073f;
+}
+
+.login__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login__submit {
+  margin-top: 10px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #c3073f;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login__submit:hover {
+  background-color: #6f2232;
+}
